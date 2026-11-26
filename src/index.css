@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Syne", sans-serif;
+  --font-dossier: "Courier Prime", monospace;
+  --font-mono-hud: "Space Mono", monospace;
+
+  --color-void: #0a0c0e;
+  --color-slate-deep: #121416;
+  --color-slate-card: #181f26;
+  --color-slate-border: #242d38;
+  --color-mist: #637586;
+  --color-paper: #d4d0c5;
+  --color-paper-bright: #e8e5dc;
+  --color-crimson: #ba181b;
+  --color-crimson-deep: #9b2226;
+  --color-crimson-bright: #e63946;
+}
+
+* {
+  box-sizing: border-box;
+  border-radius: 0 !important;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #0a0c0e;
+  color: #e2e2e5;
+  font-family: "Space Mono", monospace;
+  touch-action: none;
+}
+
+.crt-scanlines {
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0) 0px,
+    rgba(0, 0, 0, 0) 2px,
+    rgba(0, 0, 0, 0.22) 3px,
+    rgba(0, 0, 0, 0.22) 4px
+  );
+}
+
+.hud-text-shadow {
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92), 0 0 8px rgba(0, 0, 0, 0.75);
+}
+
+.dossier-paper-shadow {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.78);
+}
+
+@keyframes twitch {
+  0%, 100% {
+    transform: translate(0, 0);
+  }
+  20% {
+    transform: translate(-2px, 1px);
+  }
+  40% {
+    transform: translate(2px, -1px);
+  }
+  60% {
+    transform: translate(-1px, -2px);
+  }
+  80% {
+    transform: translate(1px, 2px);
+  }
+}
+
+.paranoia-twitch {
+  animation: twitch 0.14s steps(2, end) infinite;
+}

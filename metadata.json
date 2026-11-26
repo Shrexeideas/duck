@@ -1,0 +1,6 @@
+{
+  "name": "DON'T LOOK AT THE DUCK",
+  "description": "A first-person 3D psychological horror investigation set in an abandoned playground at night.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
